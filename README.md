@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm KESHANT 👋
 
-<!--
-**keshant-commits/keshant-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a first-year university student exploring the world of coding.  
+💻 Currently learning **Python** and want to build fun projects like logic games & hackathon challenges.  
+⚡ Interested in **gamified tech solutions** and interactive educational platforms.  
+🌱 My short-term goal: Master Python modules and create user-friendly apps.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Technologies & Tools
+- Python 🐍
+- Git & GitHub
+
+---
+
+## 🎯 Fun Fact
+I treat coding errors as puzzles to solve, not problems to fear 😄
