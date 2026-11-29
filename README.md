@@ -10,6 +10,7 @@
 ## 🔧 Technologies & Tools
 - Python 🐍
 - Git & GitHub
+- C++
 
 ---
 
